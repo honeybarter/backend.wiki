@@ -13,6 +13,12 @@ To build tools for better romantic relations
 * Coupon 
 > Coupon is a promise made by one party to another with a fixed expiry date and specific task to complete
 > It should incorporate comments(with ability to add pics) and gifs
+
+# MVP
+* Web app
+* Login using google/mobile number
+* Mobile first
+*
 > Good to have : a point based system to encourage couples to complete more tasks
 > Edit core components (task, expiry date, etc) coupons should be approved by both partners
 
